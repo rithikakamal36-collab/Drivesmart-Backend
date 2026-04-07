@@ -1,0 +1,22 @@
+-- Add 5 more questions for Traffic Signs Test (test_id=1) to reach 25
+INSERT INTO `questions` (`test_id`, `question`, `option_a`, `option_b`, `option_c`, `option_d`, `correct_option`) VALUES
+('What does a red traffic light mean?', 'Stop', 'Go', 'Slow down', 'Turn left', 1),
+('What does a yellow traffic light indicate?', 'Stop immediately', 'Prepare to stop', 'Go fast', 'Turn right', 2),
+('What does a green traffic light mean?', 'Stop', 'Wait', 'Go', 'Slow down', 3),
+('What does a STOP sign mean?', 'Slow down', 'Stop completely', 'Go carefully', 'Yield', 2),
+('What does a YIELD sign mean?', 'Stop', 'Give way to other vehicles', 'Speed up', 'No entry', 2),
+('What does a No Entry sign mean?', 'Road closed', 'No parking', 'Vehicles not allowed', 'One way', 3),
+('What does a Speed Limit sign show?', 'Minimum speed', 'Maximum allowed speed', 'Recommended speed', 'Average speed', 2),
+('What should you do at a pedestrian crossing?', 'Speed up', 'Stop for pedestrians', 'Honk', 'Ignore', 2),
+('What does a roundabout sign mean?', 'Stop', 'Give priority', 'Circular traffic ahead', 'Road closed', 3),
+('What does a U-Turn sign indicate?', 'No parking', 'Turn left', 'U-turn allowed', 'U-turn prohibited', 3),
+('What does a No Parking sign mean?', 'No stopping', 'Parking not allowed', 'Parking allowed', 'Temporary stop allowed', 2),
+('What does a School Zone sign indicate?', 'Hospital nearby', 'Children crossing', 'Speed limit ends', 'Playground', 2),
+('What should you do when an ambulance approaches?', 'Speed up', 'Stop immediately', 'Give way', 'Ignore', 3),
+('What does a Slippery Road sign mean?', 'Road under repair', 'Sharp turn', 'Road may be slippery', 'No entry', 3),
+('What does a Horn Prohibited sign mean?', 'Use horn', 'Horn allowed', 'No horn usage', 'Emergency only', 3),
+('What should you do at a railway crossing without gates?', 'Speed up', 'Stop and look both ways', 'Ignore', 'Honk', 2),
+('What does a One Way sign mean?', 'Traffic in one direction', 'No entry', 'Road closed', 'Parking allowed', 1),
+('What does a Narrow Road Ahead sign indicate?', 'Road widens', 'Road ends', 'Road narrows', 'Bridge ahead', 3),
+('What does a Traffic Police Ahead sign mean?', 'Speed up', 'Stop', 'Police checkpoint ahead', 'Road closed', 3),
+('What should you do when traffic signal is flashing red?', 'Go', 'Slow down', 'Stop', 'Ignore', 3);

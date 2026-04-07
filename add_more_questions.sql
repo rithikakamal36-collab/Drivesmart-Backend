@@ -1,0 +1,20 @@
+-- Add 18 more questions for Traffic Signs Test (test_id=1)
+INSERT INTO `questions` (`test_id`, `question`, `option_a`, `option_b`, `option_c`, `option_d`, `correct_option`) VALUES
+(1, 'What does a broken white line mean?', 'You may change lanes if safe', 'Do not cross', 'Stop', 'Slow down', 'A'),
+(1, 'A flashing red light means?', 'Stop completely', 'Slow down', 'Yield', 'Go', 'A'),
+(1, 'What does a round blue sign indicate?', 'Regulatory/Mandatory', 'Warning', 'Information', 'Construction', 'A'),
+(1, 'Meaning of a diamond shaped sign?', 'Warning/Hazard', 'Speed limit', 'School zone', 'Hospital', 'A'),
+(1, 'Green traffic light means?', 'Go if safe', 'Stop', 'Prepare to stop', 'Turn right only', 'A'),
+(1, 'Sign with a walking person?', 'Pedestrian crossing', 'School', 'Park', 'Jogging path', 'A'),
+(1, 'Blue H sign?', 'Hospital', 'Hotel', 'House', 'Highway', 'A'),
+(1, 'Octagon shaped sign?', 'Stop', 'Yield', 'No Entry', 'Speed Limit', 'A'),
+(1, 'Inverted triangle sign?', 'Yield', 'Stop', 'School', 'Merge', 'A'),
+(1, 'Crossbuck sign location?', 'Railroad crossing', 'School', 'Hospital', 'Church', 'A'),
+(1, 'What to do at a yellow light?', 'Stop if safe', 'Speed up', 'Go', 'Honk', 'A'),
+(1, 'No U-Turn sign shape?', 'Circle with slash', 'Square', 'Triangle', 'Diamond', 'A'),
+(1, 'Slippery when wet sign?', 'Car with skid marks', 'Rain cloud', 'Waves', 'Umbrella', 'A'),
+(1, 'Deer crossing sign color?', 'Yellow', 'Red', 'Blue', 'Green', 'A'),
+(1, 'Do not enter sign color?', 'Red and White', 'Yellow and Black', 'Blue', 'Green', 'A'),
+(1, 'Speed limit 50 sign?', 'Max speed 50', 'Min speed 50', 'Route 50', '50 miles to go', 'A'),
+(1, 'Left turn only sign?', 'Arrow pointing left', 'No right turn', 'Left lane ends', 'One way', 'A'),
+(1, 'Two way traffic sign?', 'Two arrows opposite direction', 'One arrow', 'Crossed arrows', 'Circle arrows', 'A');
